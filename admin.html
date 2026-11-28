@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin — NKH SOMRAT MUSIC</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script defer src="admin.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">NKH SOMRAT<span> MUSIC</span></a><a class="admin-link" href="index.html">VIEW SITE ↗</a></header>
+<main class="admin-main">
+<section class="admin-title"><p class="eyebrow">PRIVATE AREA</p><h1>ADMIN PANEL</h1><p class="sub">ছবি আপলোড ও গ্যালারি পরিচালনা</p></section>
+<section id="loginPanel" class="panel">
+<h2>ADMIN LOGIN</h2><form id="loginForm"><label>Email<input id="email" type="email" autocomplete="username" required></label><label>Password<input id="password" type="password" autocomplete="current-password" required></label><button class="btn" type="submit">LOGIN</button></form><p id="loginMsg" class="msg"></p>
+</section>
+<section id="dashboard" class="panel hidden">
+<div class="panel-head"><h2>NEW PHOTO</h2><button id="logout" class="btn btn-outline" type="button">LOG OUT</button></div>
+<form id="uploadForm">
+<label>ছবির শিরোনাম<input id="title" maxlength="100" placeholder="যেমন: নতুন গানের মুহূর্ত"></label>
+<label>ছবির বিবরণ<textarea id="caption" rows="3" maxlength="500" placeholder="ছবির ছোট বিবরণ (ঐচ্ছিক)"></textarea></label>
+<label class="file-label">ছবি নির্বাচন<input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+<img id="preview" class="preview hidden" alt="ছবির প্রিভিউ">
+<button class="btn" type="submit">CREATE NEW FILE & PUBLISH</button>
+</form><p id="uploadMsg" class="msg"></p>
+<div class="panel-head list-head"><h2>MY PHOTOS</h2><span id="adminCount" class="count">০ ছবি</span></div>
+<div id="adminGallery" class="admin-gallery"></div>
+</section>
+</main><footer>NKH SOMRAT MUSIC • ADMIN</footer>
+</body></html>
