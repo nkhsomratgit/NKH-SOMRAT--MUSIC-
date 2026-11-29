@@ -10,7 +10,7 @@
 <body>
 <header class="top"><a class="brand" href="index.html">বাউল সম্রাট<span> / ADMIN</span></a><a class="admin-link" href="index.html">VIEW SITE ↗</a></header>
 <main class="admin-main">
-<section class="admin-title"><p class="eyebrow">PRIVATE AREA</p><h1>ADMIN PANEL</h1><p class="sub">ছবি ও TXT ফাইল প্রকাশ এবং গ্যালারি পরিচালনা</p></section>
+<section class="admin-title"><p class="eyebrow">PRIVATE AREA</p><h1>ADMIN PANEL</h1><p class="sub">ছবি ও গানের লিরিক্স প্রকাশ এবং গ্যালারি পরিচালনা</p></section>
 <section id="loginPanel" class="panel">
 <h2>ADMIN LOGIN</h2>
 <form id="loginForm">
@@ -23,9 +23,9 @@
 <div class="panel-head"><h2>নতুন পোস্ট</h2><button id="logout" class="btn btn-outline" type="button">LOG OUT</button></div>
 <form id="uploadForm">
 <label>পোস্টের শিরোনাম<input id="title" maxlength="100" placeholder="যেমন: নতুন গানের মুহূর্ত"></label>
-<label>ছবির নিচের লেখা (ঐচ্ছিক)<textarea id="caption" rows="3" maxlength="5000" placeholder="ছবির নিচে ছোট লেখা"></textarea></label>
-<label>TXT ফাইল (ঐচ্ছিক)<input id="textFile" type="file" accept=".txt,text/plain"></label>
-<label>ছবি নির্বাচন<input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+<label>গানের সম্পূর্ণ লিরিক্স লিখুন<textarea id="caption" rows="3" maxlength="5000" placeholder="এখানে সম্পূর্ণ গান লিখুন..."></textarea></label>
+
+<label>ছবি নির্বাচন (লিরিক্স বক্সের উপরে)<input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
 <img id="preview" class="preview hidden" alt="সম্পূর্ণ ছবির প্রিভিউ">
 <button class="btn" type="submit">PUBLISH POST</button>
 </form><p id="uploadMsg" class="msg"></p>

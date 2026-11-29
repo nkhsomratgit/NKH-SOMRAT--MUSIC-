@@ -31,14 +31,9 @@ document.addEventListener('DOMContentLoaded',async()=>{
  $('uploadForm').addEventListener('submit',async e=>{
   e.preventDefault();
   const file=$('photo').files[0];if(!file)return;
-  const txt=$('textFile').files[0];
-  if(txt&&(txt.size>500*1024||(!txt.name.toLowerCase().endsWith('.txt')&&txt.type!=='text/plain'))){
-   $('uploadMsg').textContent='সর্বোচ্চ ৫০০ KB-এর TXT ফাইল দিন।';return;
-  }
   const btn=e.submitter;btn.disabled=true;$('uploadMsg').textContent='পোস্ট প্রকাশ হচ্ছে...';
   try{
    let caption=$('caption').value.trim();
-   if(txt){const text=await txt.text();caption=caption?caption+'\n\n'+text:text;}
    const ext=file.name.split('.').pop().toLowerCase();
    const path=`${Date.now()}-${crypto.randomUUID()}.${ext}`;
    const {error:upErr}=await db.storage.from('music-posts').upload(path,file,{cacheControl:'3600',upsert:false,contentType:file.type});
